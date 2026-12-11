@@ -15,4 +15,4 @@ void main(){
     printf("factorial of %d =%d",num,factorial(num));
 
 
-}
+} 
