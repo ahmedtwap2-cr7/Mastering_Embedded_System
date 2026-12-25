@@ -14,12 +14,12 @@ This repository contains my **assignments, labs, drivers and projects**, pushed 
 
 ---
 
-## 📘 First Term ![In Progress](https://img.shields.io/badge/In%20Progress-20%25-orange)
+## 📘 First Term ![In Progress](https://img.shields.io/badge/In%40Progress-20%25-orange)
 
 - **Unit 1: Introduction**  
   ![Progress](https://img.shields.io/badge/100%25%20Completed-brightgreen)
 - **Unit 2: C Programming**  
-  ![Progress](https://img.shields.io/badge/0%25%20Completed-red)
+  ![Progress](https://img.shields.io/badge/0%25%20Completed-brightgreen)
 - **Unit 3: Embedded C**  
   ![Progress](https://img.shields.io/badge/0%25%20Completed-red)
 - **Unit 4: System Architecture**  
