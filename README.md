@@ -19,7 +19,7 @@ This repository contains my **assignments, labs, drivers and projects**, pushed 
 - **Unit 1: Introduction**  
   ![Progress](https://img.shields.io/badge/100%25%20Completed-brightgreen)
 - **Unit 2: C Programming**  
-  ![Progress](https://img.shields.io/badge/0%25%20Completed-brightgreen)
+  ![Progress](https://img.shields.io/badge/100%25%20Completed-brightgreen)
 - **Unit 3: Embedded C**  
   ![Progress](https://img.shields.io/badge/0%25%20Completed-red)
 - **Unit 4: System Architecture**  
