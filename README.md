@@ -14,12 +14,18 @@ This repository contains my **assignments, labs, drivers and projects**, pushed 
 
 ---
 
-## 📘 First Term ![In Progress](https://img.shields.io/badge/In%40Progress-20%25-orange)
+## 📘 First Term ![In Progress](https://img.shields.io/badge/In%20Progress-40%25-orange)
 
 - **Unit 1: Introduction**  
   ![Progress](https://img.shields.io/badge/100%25%20Completed-brightgreen)
-- **Unit 2: C Programming**  
+- **[Unit 2: C Programming](./C_Programming)**  
   ![Progress](https://img.shields.io/badge/100%25%20Completed-brightgreen)
+  - [Lecture 1: C Basics](./C_Programming/Lecture_1_Basics) (7 exercises)
+  - [Lecture 2: Loops & Conditions](./C_Programming/Lecture_2_Loop_Conditions) (8 exercises)
+  - [Lecture 3: Arrays & Strings](./C_Programming/Lecture_3_Arrays_String) (8 exercises)
+  - [Lecture 4: Functions & Recursion](./C_Programming/Lecture_4_Functions) (4 exercises)
+  - [Lecture 5: Structures, Enums & Unions](./C_Programming/Lecture_5_Structure_Enum_Uonion) (4 exercises)
+  - [Lecture 6: Pointers](./C_Programming/Lecture_6_Pointers) (5 exercises)
 - **Unit 3: Embedded C**  
   ![Progress](https://img.shields.io/badge/0%25%20Completed-red)
 - **Unit 4: System Architecture**  
